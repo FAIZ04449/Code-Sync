@@ -127,22 +127,7 @@ If you find this helpful or valuable, please consider 🌟 starring the reposito
 
 This project is licensed under the [MIT License](LICENSE).
 
-## 🌟 Appreciation for Resources
 
-Special thanks to:
-
-- EMKC for providing the Piston API:
-
-  - [Piston Repository](https://github.com/engineer-man/piston)
-  - [Piston Docs](https://piston.readthedocs.io/en/latest/api-v2/)
-
-- Tldraw contributors:
-  - [Tldraw Repository](https://github.com/tldraw/tldraw)
-  - [Tldraw Documentation](https://tldraw.dev/)
-
-- Pollinations AI:
-  - [Pollinations Repository](https://github.com/pollinations/pollinations)
-  - [Pollinations Docs](https://pollinations.ai/)
 
 ## ✍️ About Developer
 
@@ -169,10 +154,5 @@ Special thanks to:
   </tbody>
 </table>
 
-## 👥 Collaborators
-
-<a href="https://github.com/sahilatahar/Code-Sync/graphs/contributors">
-   <img src="https://contrib.rocks/image?repo=sahilatahar/Code-Sync" />
-</a>
 
 
